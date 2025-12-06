@@ -41,7 +41,7 @@
     <div style="width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#6ee7b7);display:flex;align-items:center;justify-content:center;font-weight:700;color:#032033">F</div>
     <div>
       <h1>Family Photos Gallery </h1>
-      <div class="muted">A small, private gallery — upload, view, and keep local.</div>
+      <div class="muted">A small, private gallery  upload, view, and keep local.</div>
     </div>
   </header>
 
@@ -91,7 +91,7 @@
     const downloadBtn = document.getElementById('downloadBtn');
     const clearAll = document.getElementById('clearAll');
 
-    const STORAGE_KEY = 'family_photos_v1';
+    const STORAGE_KEY = 'family_pictures_v1';
     let images = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
     let currentIndex = 0;
 
